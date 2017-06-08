@@ -1,4 +1,3 @@
-# Mockups
 Mockups are a great way to communicate where we want to take the UI and plan work.
 
 ## Repository
